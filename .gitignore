@@ -27,8 +27,8 @@ fotos/
 logs/
 data/
 notebooks/
-model/*.h5
-model/*.pb
+# model/*.h5
+# model/*.pb
 *.log
 
 # Docker
